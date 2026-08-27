@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yatendra Chandra — Stories of Love, Choice, Courage and Consequence</title>
+<meta name="description" content="A contemporary literary collection by Yatendra Chandra about women, relationships, responsibility and the courage to choose oneself.">
+<meta property="og:title" content="Yatendra Chandra — Literary Fiction">
+<meta property="og:description" content="Stories of love, choice, courage and consequence. Contemporary Indian literary fiction about women making consequential choices.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0B1825;
+    --deep-blue: #162B3D;
+    --ivory: #F4EBDD;
+    --gold: #C99A4A;
+    --amber: #D6A45C;
+    --charcoal: #171717;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--ivory);
+    color: var(--charcoal);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+  }
+  a { text-decoration: none; }
+  ::selection { background: var(--gold); color: var(--navy); }
+
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+
+  /* NAV */
+  .site-nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 22px 48px;
+    background: rgba(11,24,37,0.92);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border-bottom: 1px solid rgba(201,154,74,0.25);
+  }
+  .site-nav .brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    letter-spacing: 1.5px;
+    color: var(--ivory);
+    white-space: nowrap;
+  }
+  .nav-links {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .nav-link {
+    color: #D8C9AE;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+  }
+  .menu-btn {
+    background: none;
+    border: 1px solid rgba(201,154,74,0.5);
+    color: var(--amber);
+    font-size: 12px;
+    letter-spacing: 2px;
+    padding: 9px 16px;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  /* MOBILE MENU */
+  .mobile-menu {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    background: var(--navy);
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu-close {
+    position: absolute;
+    top: 24px;
+    right: 32px;
+    background: none;
+    border: none;
+    color: var(--amber);
+    font-size: 14px;
+    letter-spacing: 2px;
+    cursor: pointer;
+  }
+  .mobile-nav-link {
+    color: var(--ivory);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    text-decoration: none;
+  }
+
+  section { background: var(--ivory); }
+
+  /* HERO */
+  #hero {
+    min-height: 100vh;
+    background: radial-gradient(120% 100% at 50% 0%, var(--deep-blue) 0%, var(--navy) 60%, var(--navy) 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 120px 24px 100px;
+    position: relative;
+  }
+  .hero-rule { width: 1px; height: 60px; background: linear-gradient(var(--gold), transparent); margin-bottom: 28px; }
+  .hero-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: clamp(40px, 7vw, 88px);
+    color: var(--ivory);
+    letter-spacing: 3px;
+    margin: 0;
+    line-height: 1.05;
+  }
+  .hero-tagline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(20px, 3vw, 34px);
+    color: var(--amber);
+    letter-spacing: 2px;
+    margin: 36px 0 0;
+    line-height: 1.5;
+    max-width: 900px;
+  }
+  .hero-sub {
+    font-size: 15px;
+    color: #9FB0BE;
+    letter-spacing: 1px;
+    max-width: 520px;
+    margin: 36px 0 0;
+    line-height: 1.9;
+  }
+  .hero-ctas { display: flex; gap: 20px; margin-top: 52px; flex-wrap: wrap; justify-content: center; }
+  .btn-primary {
+    background: var(--gold);
+    color: var(--navy);
+    padding: 16px 34px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .btn-secondary {
+    border: 1px solid rgba(214,164,92,0.5);
+    color: var(--ivory);
+    padding: 16px 34px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-decoration: none;
+  }
+
+  /* THREE BOOKS */
+  #books { padding: 140px 24px; }
+  .section-heading { text-align: center; margin-bottom: 90px; }
+  .eyebrow { color: var(--gold); letter-spacing: 3px; font-size: 12px; margin: 0 0 18px; }
+  .eyebrow-amber { color: var(--amber); letter-spacing: 3px; font-size: 12px; margin: 0 0 24px; }
+  .heading-serif {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: clamp(32px, 5vw, 58px);
+    color: var(--navy);
+    margin: 0;
+    line-height: 1.15;
+  }
+  .books-grid {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 56px;
+  }
+  .book-card { text-decoration: none; color: inherit; display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .book-cover-wrap {
+    width: 100%;
+    max-width: 320px;
+    aspect-ratio: 2 / 3;
+    box-shadow: 0 30px 60px -20px rgba(11,24,37,0.4);
+    transition: transform 0.5s ease;
+    overflow: hidden;
+  }
+  .book-card:hover .book-cover-wrap { transform: translateY(-14px); }
+  .book-cover-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .book-rule { width: 36px; height: 1px; background: var(--gold); margin: 28px 0 16px; }
+  .book-title { font-family: 'Cormorant Garamond', serif; font-size: 24px; color: var(--navy); margin: 0; letter-spacing: 0.5px; }
+  .book-cta { font-size: 12px; letter-spacing: 2px; color: var(--gold); margin: 14px 0 0; }
+
+  /* CENTRAL THEME */
+  .central-theme { background: var(--deep-blue); padding: 180px 24px; text-align: center; }
+  .central-theme .heading-serif { color: var(--ivory); max-width: 900px; margin: 0 auto 60px; font-size: clamp(30px, 5vw, 52px); }
+  .central-theme-body {
+    max-width: 680px;
+    margin: 0 auto;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: clamp(18px, 2.4vw, 26px);
+    color: #C7D2DA;
+    line-height: 2.1;
+  }
+  .central-theme-body p { margin: 0 0 28px; }
+
+  /* BOOK SECTIONS */
+  .book-section {
+    background: var(--navy);
+    padding: 140px 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+  .book-section .cover {
+    max-width: 420px;
+    justify-self: center;
+    box-shadow: 0 40px 80px -20px rgba(0,0,0,0.6);
+  }
+  .book-section .cover img { width: 100%; display: block; }
+  .book-section .label { color: var(--gold); letter-spacing: 2px; font-size: 12px; margin: 0 0 20px; }
+  .book-section h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: clamp(28px, 4vw, 44px);
+    color: var(--ivory);
+    margin: 0 0 32px;
+    line-height: 1.15;
+  }
+  .book-section .quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 22px;
+    color: var(--amber);
+    line-height: 1.6;
+    margin: 0 0 32px;
+  }
+  .book-section .strapline { color: #9FB0BE; font-size: 14px; letter-spacing: 1px; line-height: 2; margin: 0 0 40px; }
+  .pill-row { display: flex; gap: 16px; flex-wrap: wrap; }
+  .pill { border: 1px solid rgba(201,154,74,0.4); color: var(--amber); font-size: 11px; letter-spacing: 1.5px; padding: 8px 16px; }
+
+  #book-one { padding: 140px 24px; }
+  #book-two { padding: 60px 24px 140px; }
+  #book-three { padding: 60px 24px 160px; }
+  #book-two .text { order: 2; }
+  #book-two .cover { order: 1; }
+
+  /* LITERARY UNIVERSE */
+  #universe { padding: 160px 24px; }
+  .universe-heading { text-align: center; margin-bottom: 100px; }
+  .universe-heading .heading-serif { font-size: clamp(30px, 5vw, 52px); }
+  .pairs { max-width: 760px; margin: 0 auto; }
+  .pair-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    padding: 34px 0;
+    border-bottom: 1px solid rgba(201,154,74,0.3);
+  }
+  .pair-a { font-family: 'Cormorant Garamond', serif; font-size: clamp(18px, 2.6vw, 28px); color: var(--navy); text-align: right; flex: 1; }
+  .pair-amp { color: var(--gold); font-size: 14px; }
+  .pair-b { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(18px, 2.6vw, 28px); color: var(--deep-blue); text-align: left; flex: 1; }
+
+  /* THEMES */
+  .themes { background: var(--navy); padding: 160px 24px; }
+  .themes .eyebrow-amber { text-align: center; margin: 0 0 100px; }
+  .themes-list { max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 110px; }
+  .theme-q {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: clamp(26px, 4.5vw, 46px);
+    color: var(--ivory);
+    text-align: center;
+    line-height: 1.3;
+    margin: 0;
+  }
+
+  /* ABOUT */
+  #about { background: var(--deep-blue); padding: 160px 24px; }
+  .about-inner { max-width: 760px; margin: 0 auto; text-align: center; }
+  .about-inner .eyebrow-amber { margin: 0 0 24px; }
+  .about-inner h2 { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(28px, 4.5vw, 48px); color: var(--ivory); margin: 0 0 40px; }
+  .about-role { color: #9FB0BE; font-size: 12px; letter-spacing: 2px; margin: 0 0 36px; }
+  .about-quote { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(18px, 2.4vw, 24px); color: #C7D2DA; line-height: 1.9; margin: 0 0 56px; }
+  .about-rule { width: 36px; height: 1px; background: var(--gold); margin: 0 auto 40px; }
+  .about-books-label { color: var(--amber); font-size: 12px; letter-spacing: 2px; margin: 0 0 20px; }
+  .about-books { font-family: 'Cormorant Garamond', serif; font-size: 19px; color: var(--ivory); line-height: 2.1; margin: 0; }
+
+  /* AUTHOR'S NOTE */
+  #note { padding: 160px 24px; }
+  .note-inner { max-width: 680px; margin: 0 auto; text-align: center; }
+  .note-inner .eyebrow { margin: 0 0 40px; }
+  .note-quote { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(19px, 2.8vw, 27px); color: var(--navy); line-height: 2; margin: 0; }
+
+  /* EXCERPTS */
+  #excerpts { background: var(--navy); padding: 160px 24px; }
+  #excerpts .eyebrow-amber { text-align: center; margin: 0 0 100px; }
+  .excerpts-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 64px; }
+  .excerpt { text-align: center; }
+  .excerpt-label { color: #9FB0BE; font-size: 11px; letter-spacing: 2px; margin: 0 0 28px; }
+  .excerpt-quote { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 22px; color: var(--ivory); line-height: 1.7; margin: 0 0 32px; }
+  .excerpt-more { color: var(--gold); font-size: 12px; letter-spacing: 2px; text-decoration: none; border-bottom: 1px solid rgba(201,154,74,0.4); padding-bottom: 6px; }
+
+  /* STORIES IN CONVERSATION */
+  .conversation { padding: 160px 24px; text-align: center; }
+  .conversation .eyebrow { margin: 0 0 70px; }
+  .conversation-steps { display: flex; flex-direction: column; align-items: center; gap: 8px; margin-bottom: 70px; }
+  .conversation-steps p { font-family: 'Cormorant Garamond', serif; font-size: 22px; color: var(--navy); margin: 10px 0; }
+  .conversation-steps .arrow { color: var(--gold); margin: 0; }
+  .conversation h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: clamp(26px, 4vw, 42px);
+    color: var(--deep-blue);
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.3;
+  }
+
+  /* REVIEWS */
+  .reviews { background: var(--navy); padding: 120px 24px; text-align: center; }
+  .reviews .eyebrow-amber { margin: 0 0 24px; }
+  .reviews p.placeholder { color: #6B7C89; font-size: 14px; letter-spacing: 1px; font-style: italic; margin: 0; }
+
+  /* PRESS */
+  #press { background: var(--deep-blue); padding: 120px 24px; text-align: center; }
+  #press .eyebrow-amber { margin: 0 0 24px; }
+  #press .placeholder { color: #8C9EAB; font-size: 14px; letter-spacing: 1px; font-style: italic; margin: 0 0 40px; }
+  .press-tags { display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; }
+  .press-tag { color: #7C8FA0; font-size: 12px; letter-spacing: 2px; }
+
+  /* NEWSLETTER */
+  #newsletter { padding: 140px 24px; text-align: center; }
+  #newsletter h2 { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(28px, 4.5vw, 44px); color: var(--navy); margin: 0 0 24px; }
+  #newsletter .sub { color: #5A5A5A; font-size: 14px; letter-spacing: 0.5px; margin: 0 0 48px; }
+  .newsletter-form { display: flex; gap: 0; justify-content: center; max-width: 440px; margin: 0 auto; flex-wrap: wrap; }
+  .newsletter-form input {
+    flex: 1;
+    min-width: 220px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--navy);
+    padding: 14px 4px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    color: var(--navy);
+    outline: none;
+    font-family: 'DM Sans', sans-serif;
+  }
+  .newsletter-form input::placeholder { color: rgba(11,24,37,0.55); }
+  .newsletter-form button {
+    background: none;
+    border: none;
+    border-bottom: 1px solid var(--navy);
+    color: var(--navy);
+    padding: 14px 4px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    margin-left: 20px;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  /* FINAL SECTION */
+  .final-section { background: var(--navy); padding: 180px 24px; text-align: center; }
+  .final-section h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: clamp(32px, 6vw, 64px);
+    color: var(--ivory);
+    margin: 0 0 60px;
+    line-height: 1.2;
+  }
+  .final-section h2 em { font-style: italic; color: var(--amber); }
+  .final-eyebrow { color: #8C9EAB; letter-spacing: 2px; font-size: 12px; margin: 0 0 30px; }
+  .final-books { font-family: 'Cormorant Garamond', serif; font-size: 18px; color: #C7D2DA; line-height: 2.2; margin: 0 0 56px; }
+  .final-section .btn-secondary { border: 1px solid rgba(214,164,92,0.6); padding: 16px 40px; }
+
+  /* FOOTER */
+  footer { background: var(--navy); padding: 40px 24px; text-align: center; border-top: 1px solid rgba(201,154,74,0.15); }
+  footer p { color: #5A6B78; font-size: 11px; letter-spacing: 1px; margin: 0; }
+
+  @media (max-width: 860px) {
+    .site-nav { padding: 18px 24px; }
+    .nav-links { display: none; }
+    .book-section { grid-template-columns: 1fr; gap: 48px; padding-left: 24px; padding-right: 24px; }
+    #book-two .text { order: 1; }
+    #book-two .cover { order: 2; }
+    #hero, #books, #universe, .themes, #about, #note, #excerpts, .conversation, #newsletter, .central-theme, .final-section {
+      padding-top: 100px;
+      padding-bottom: 100px;
+    }
+    .pair-row { flex-direction: column; gap: 8px; text-align: center; }
+    .pair-a, .pair-b { text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="site-nav">
+  <a href="#hero" class="brand">YATENDRA CHANDRA</a>
+  <div class="nav-links">
+    <a href="#books" class="nav-link">BOOKS</a>
+    <a href="#universe" class="nav-link">THE STORIES</a>
+    <a href="#excerpts" class="nav-link">EXCERPTS</a>
+    <a href="#about" class="nav-link">ABOUT</a>
+    <a href="#note" class="nav-link">AUTHOR'S NOTE</a>
+    <a href="#press" class="nav-link">PRESS</a>
+    <a href="#newsletter" class="nav-link">CONTACT</a>
+  </div>
+  <button type="button" class="menu-btn" id="menuToggle">MENU</button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button type="button" class="mobile-menu-close" id="menuClose">CLOSE</button>
+  <a href="#books" class="mobile-nav-link">BOOKS</a>
+  <a href="#universe" class="mobile-nav-link">THE STORIES</a>
+  <a href="#excerpts" class="mobile-nav-link">EXCERPTS</a>
+  <a href="#about" class="mobile-nav-link">ABOUT</a>
+  <a href="#note" class="mobile-nav-link">AUTHOR'S NOTE</a>
+  <a href="#press" class="mobile-nav-link">PRESS</a>
+  <a href="#newsletter" class="mobile-nav-link">CONTACT</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-rule"></div>
+  <h1 class="hero-title">YATENDRA CHANDRA</h1>
+  <p class="hero-tagline">STORIES OF LOVE. CHOICE.<br>COURAGE. AND THE LIVES WE<br>CHOOSE TO BUILD.</p>
+  <p class="hero-sub">A contemporary literary collection about women, relationships, responsibility and the courage to choose oneself.</p>
+  <div class="hero-ctas">
+    <a href="#universe" class="btn-primary">ENTER THE WORLD</a>
+    <a href="#books" class="btn-secondary">EXPLORE THE BOOKS</a>
+  </div>
+</section>
+
+<!-- THREE BOOKS -->
+<section id="books">
+  <div class="section-heading">
+    <p class="eyebrow">THE COLLECTION</p>
+    <h2 class="heading-serif">THREE STORIES.<br>THREE WOMEN.<br>THREE CHOICES.</h2>
+  </div>
+  <div class="books-grid">
+    <a href="#book-one" class="book-card">
+      <div class="book-cover-wrap"><img src="assets/book-cover-1.png" alt="Love in the Shape of Life"></div>
+      <div class="book-rule"></div>
+      <p class="book-title">LOVE IN THE SHAPE OF LIFE</p>
+      <p class="book-cta">ENTER THE STORY</p>
+    </a>
+    <a href="#book-two" class="book-card">
+      <div class="book-cover-wrap"><img src="assets/book-cover-2.png" alt="A Woman in the Middle of Everything"></div>
+      <div class="book-rule"></div>
+      <p class="book-title">A WOMAN IN THE MIDDLE OF EVERYTHING</p>
+      <p class="book-cta">ENTER THE STORY</p>
+    </a>
+    <a href="#book-three" class="book-card">
+      <div class="book-cover-wrap"><img src="assets/book-cover-3.png" alt="A Lady on Her Own Terms"></div>
+      <div class="book-rule"></div>
+      <p class="book-title">A LADY ON HER OWN TERMS</p>
+      <p class="book-cta">ENTER THE STORY</p>
+    </a>
+  </div>
+</section>
+
+<!-- CENTRAL THEME -->
+<section class="central-theme">
+  <p class="eyebrow-amber">THE CENTRAL THEME</p>
+  <h2 class="heading-serif">THESE ARE STORIES<br>ABOUT CHOICES.</h2>
+  <div class="central-theme-body">
+    <p>Sometimes love asks us to stay.</p>
+    <p>Sometimes responsibility asks us to endure.</p>
+    <p>And sometimes the hardest choice is simply choosing ourselves.</p>
+  </div>
+</section>
+
+<!-- BOOK ONE -->
+<section id="book-one" class="book-section">
+  <div class="cover"><img src="assets/book-cover-1.png" alt="Love in the Shape of Life"></div>
+  <div class="text">
+    <p class="label">BOOK ONE</p>
+    <h3>LOVE IN THE SHAPE OF LIFE</h3>
+    <p class="quote">"Some loves don't ask to be easy.<br>They ask to be honest."</p>
+    <p class="strapline">A STORY OF CARE, COURAGE, AND THE FREEDOM TO CHOOSE.</p>
+    <div class="pill-row">
+      <span class="pill">LOVE</span><span class="pill">CARE</span><span class="pill">COURAGE</span><span class="pill">RESPONSIBILITY</span><span class="pill">CHOICE</span><span class="pill">FREEDOM</span>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK TWO -->
+<section id="book-two" class="book-section">
+  <div class="text">
+    <p class="label">BOOK TWO</p>
+    <h3>A WOMAN IN THE MIDDLE OF EVERYTHING</h3>
+    <p class="quote">"Eight years of silence.<br>One choice that changed everything."</p>
+    <p class="strapline">A STORY OF LOVE, DUTY, AND THE COURAGE TO CHOOSE YOURSELF.</p>
+    <div class="pill-row">
+      <span class="pill">LOVE</span><span class="pill">DUTY</span><span class="pill">IDENTITY</span><span class="pill">RESPONSIBILITY</span><span class="pill">SELFHOOD</span><span class="pill">CHOICE</span>
+    </div>
+  </div>
+  <div class="cover"><img src="assets/book-cover-2.png" alt="A Woman in the Middle of Everything"></div>
+</section>
+
+<!-- BOOK THREE -->
+<section id="book-three" class="book-section">
+  <div class="cover"><img src="assets/book-cover-3.png" alt="A Lady on Her Own Terms"></div>
+  <div class="text">
+    <p class="label">BOOK THREE</p>
+    <h3>A LADY ON HER OWN TERMS</h3>
+    <p class="quote">"She didn't wait for permission.<br>She built her life."</p>
+    <p class="strapline">A NOVEL OF CHOICE. COURAGE. CONSEQUENCE.</p>
+    <div class="pill-row">
+      <span class="pill">INDEPENDENCE</span><span class="pill">CHOICE</span><span class="pill">COURAGE</span><span class="pill">CONSEQUENCE</span><span class="pill">SELF-DETERMINATION</span>
+    </div>
+  </div>
+</section>
+
+<!-- LITERARY UNIVERSE -->
+<section id="universe">
+  <div class="universe-heading">
+    <p class="eyebrow">THE LITERARY UNIVERSE</p>
+    <h2 class="heading-serif">THE WORLD OF YATENDRA CHANDRA</h2>
+  </div>
+  <div class="pairs">
+    <div class="pair-row"><span class="pair-a">LOVE</span><span class="pair-amp">&amp;</span><span class="pair-b">DUTY</span></div>
+    <div class="pair-row"><span class="pair-a">DESIRE</span><span class="pair-amp">&amp;</span><span class="pair-b">RESPONSIBILITY</span></div>
+    <div class="pair-row"><span class="pair-a">SILENCE</span><span class="pair-amp">&amp;</span><span class="pair-b">SPEECH</span></div>
+    <div class="pair-row"><span class="pair-a">FEAR</span><span class="pair-amp">&amp;</span><span class="pair-b">COURAGE</span></div>
+    <div class="pair-row"><span class="pair-a">THE LIFE WE INHERIT</span><span class="pair-amp">&amp;</span><span class="pair-b">THE LIFE WE CHOOSE</span></div>
+  </div>
+</section>
+
+<!-- THEMES -->
+<section class="themes">
+  <p class="eyebrow-amber">THE QUESTIONS THESE STORIES ASK</p>
+  <div class="themes-list">
+    <p class="theme-q">WHAT DOES LOVE REALLY ASK OF US?</p>
+    <p class="theme-q">WHEN DOES DUTY BECOME TOO MUCH?</p>
+    <p class="theme-q">CAN WE CARE FOR SOMEONE WITHOUT LOSING OURSELVES?</p>
+    <p class="theme-q">IS FREEDOM ALWAYS WITHOUT CONSEQUENCE?</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-inner">
+    <p class="eyebrow-amber">ABOUT THE AUTHOR</p>
+    <h2>ABOUT YATENDRA CHANDRA</h2>
+    <p class="about-role">AUTHOR &nbsp;&middot;&nbsp; STORYTELLER &nbsp;&middot;&nbsp; OBSERVER OF HUMAN RELATIONSHIPS</p>
+    <p class="about-quote">"Yatendra Chandra writes about people standing at the difficult intersection of love, responsibility and choice."</p>
+    <div class="about-rule"></div>
+    <p class="about-books-label">THE BOOKS</p>
+    <p class="about-books">Love in the Shape of Life<br>A Woman in the Middle of Everything<br>A Lady on Her Own Terms</p>
+  </div>
+</section>
+
+<!-- AUTHOR'S NOTE -->
+<section id="note">
+  <div class="note-inner">
+    <p class="eyebrow">A NOTE FROM YATENDRA CHANDRA</p>
+    <p class="note-quote">"Some stories begin with love.<br>Others begin with the moment someone realizes that love alone cannot decide the shape of a life."</p>
+  </div>
+</section>
+
+<!-- EXCERPTS -->
+<section id="excerpts">
+  <p class="eyebrow-amber">READ A LITTLE</p>
+  <div class="excerpts-grid">
+    <div class="excerpt">
+      <p class="excerpt-label">BOOK ONE</p>
+      <p class="excerpt-quote">"Some choices do not break the heart. They redefine it."</p>
+      <a href="#book-one" class="excerpt-more">READ MORE</a>
+    </div>
+    <div class="excerpt">
+      <p class="excerpt-label">BOOK TWO</p>
+      <p class="excerpt-quote">"The door was never locked. She just had to choose to open it."</p>
+      <a href="#book-two" class="excerpt-more">READ MORE</a>
+    </div>
+    <div class="excerpt">
+      <p class="excerpt-label">BOOK THREE</p>
+      <p class="excerpt-quote">"She built a life that finally looked like her own."</p>
+      <a href="#book-three" class="excerpt-more">READ MORE</a>
+    </div>
+  </div>
+</section>
+
+<!-- STORIES IN CONVERSATION -->
+<section class="conversation">
+  <p class="eyebrow">THE STORIES IN CONVERSATION</p>
+  <div class="conversation-steps">
+    <p>WHAT DOES LOVE ASK OF US?</p>
+    <p class="arrow">&darr;</p>
+    <p>WHAT DOES DUTY ASK OF US?</p>
+    <p class="arrow">&darr;</p>
+    <p>WHAT DO WE ASK OF OURSELVES?</p>
+  </div>
+  <h3>HOW DO WE BUILD A LIFE<br>THAT IS TRULY OUR OWN?</h3>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews">
+  <p class="eyebrow-amber">WHAT READERS ARE SAYING</p>
+  <p class="placeholder">Reader endorsements will appear here once available.</p>
+</section>
+
+<!-- PRESS -->
+<section id="press">
+  <p class="eyebrow-amber">PRESS &amp; CONVERSATIONS</p>
+  <p class="placeholder">Interviews, articles and conversations will be added here as they are published.</p>
+  <div class="press-tags">
+    <span class="press-tag">INTERVIEWS</span><span class="press-tag">ARTICLES</span><span class="press-tag">PODCASTS</span><span class="press-tag">EVENTS</span>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section id="newsletter">
+  <h2>LET THE STORIES FIND YOU</h2>
+  <p class="sub">New stories, excerpts, reflections and conversations from Yatendra Chandra.</p>
+  <form class="newsletter-form" id="newsletterForm">
+    <input type="email" required placeholder="EMAIL" id="newsletterEmail">
+    <button type="submit" id="newsletterSubmit">SUBSCRIBE</button>
+  </form>
+</section>
+
+<!-- FINAL SECTION -->
+<section class="final-section">
+  <h2>SOME LIVES<br>ARE GIVEN TO US.<br><em>SOME LIVES<br>WE CHOOSE.</em></h2>
+  <p class="final-eyebrow">THE STORIES OF YATENDRA CHANDRA</p>
+  <p class="final-books">Love in the Shape of Life<br>A Woman in the Middle of Everything<br>A Lady on Her Own Terms</p>
+  <a href="#books" class="btn-secondary">EXPLORE THE BOOKS</a>
+</section>
+
+<footer>
+  <p>YATENDRA CHANDRA &nbsp;&middot;&nbsp; Stories of love, choice, courage and consequence.</p>
+</footer>
+
+<script>
+  (function () {
+    var menuToggle = document.getElementById('menuToggle');
+    var menuClose = document.getElementById('menuClose');
+    var mobileMenu = document.getElementById('mobileMenu');
+
+    function openMenu() { mobileMenu.classList.add('open'); }
+    function closeMenu() { mobileMenu.classList.remove('open'); }
+
+    menuToggle.addEventListener('click', openMenu);
+    menuClose.addEventListener('click', closeMenu);
+    mobileMenu.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', closeMenu);
+    });
+
+    var form = document.getElementById('newsletterForm');
+    var submitBtn = document.getElementById('newsletterSubmit');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var email = document.getElementById('newsletterEmail').value;
+      if (email) submitBtn.textContent = 'THANK YOU';
+    });
+  })();
+</script>
+
+</body>
+</html>
